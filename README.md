@@ -9,3 +9,10 @@ currently I learning Java, Python, C, C++ and SQL.
 Improving my problem solving and programming skill.
 Intersted in software development and open source.
 Working on academic and real world projects.
+
+### Technologies I am learning
+Java <br>
+Python <br>
+C++ <br>
+SQL <br>
+GitHub
